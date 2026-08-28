@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Estás Invitado al Gran Cumpleaños de Alejandro!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Montserrat:ital,wght@0,300;0,700;0,900;1,400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CONTENEDOR MAESTRO DE ANIMACIONES PURAMENTE CSS (ENTRADA Y SALIDA) -->
+    <div class="master-container">
+
+        <!-- EFECTO DE CORTINAS TEATRALES ESTRAFALARIAS -->
+        <div class="curtain-left"></div>
+        <div class="curtain-right"></div>
+
+        <!-- PANTALLA DE APERTURA / INTERACCIÓN (TRIGGER POR HOVER/FOCUS PARA EVITAR JS) -->
+        <div class="portal-overlay">
+            <div class="portal-content">
+                <div class="disco-ball"></div>
+                <h1 class="portal-title">ESTÁS A PUNTO DE ENTRAR A UNA EXPERIENCIA</h1>
+                <p class="portal-subtitle">Coloca el cursor o mantén presionado el portal para desatar la magia</p>
+                <div class="magic-portal-button">
+                    <span>⚡ ROMPER EL PORTAL ⚡</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TARJETA DE INVITACIÓN PRINCIPAL -->
+        <main class="invitation-card">
+            <div class="bg-glow"></div>
+            
+            <!-- MARCO ESTRAFALARIO DECORATIVO -->
+            <div class="frame-corner top-left"></div>
+            <div class="frame-corner top-right"></div>
+            <div class="frame-corner bottom-left"></div>
+            <div class="frame-corner bottom-right"></div>
+
+            <header class="card-header">
+                <span class="badge-vip">PASE VIP EXCLUSIVO</span>
+                <h2 class="celebrity-name">ALEJANDRO</h2>
+                <p class="celebration-type">CELEBRA SU BASS-DAY / FIESTA GALÁCTICA</p>
+            </header>
+
+            <section class="card-body">
+                <div class="event-details-grid">
+                    <div class="detail-box">
+                        <span class="icon">📅</span>
+                        <h3>DÍA DEL EVENTO</h3>
+                        <p class="highlight-text">Sábado, 15 de Octubre</p>
+                        <span class="sub-text">20:00 HRS EN PUNTO</span>
+                    </div>
+
+                    <div class="detail-box">
+                        <span class="icon">📍</span>
+                        <h3>UBICACIÓN</h3>
+                        <p class="highlight-text">The Neon Palace</p>
+                        <span class="sub-text">Av. Las Galaxias #404, Zona Rosa</span>
+                    </div>
+                </div>
+
+                <div class="dress-code-banner">
+                    <span class="dc-title">✨ CÓDIGOS DE VESTUARIO ✨</span>
+                    <p>Brilla en la oscuridad / Estilo Neón Cyberpunk o Elegante Extravagante</p>
+                </div>
+            </section>
+
+            <footer class="card-footer">
+                <div class="interactive-rsvp">
+                    <a href="https://wa.me/573245652446?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20cumpleaños%20de%20Alejandro.%20¡Allí%20estaré!" 
+                       class="rsvp-btn whatsapp-link" 
+                       target="_blank" 
+                       rel="noopener noreferrer">
+                        <span class="default-state">💬 CONFIRMAR ASISTENCIA POR WHATSAPP</span>
+                    </a>
+                </div>
+                <p class="footer-note">Confirma antes del 10 de Octubre para asegurar tu acceso al VIP Lounge.</p>
+            </footer>
+        </main>
+
+        <!-- EFECTOS DE SALIDA / CIERRE ESCÉNICO -->
+        <div class="exit-screen">
+            <div class="exit-content">
+                <h2>¡GRACIAS POR SER PARTE DE ESTA LOCURA!</h2>
+                <p>La cuenta regresiva ha comenzado...</p>
+                <div class="neon-line"></div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
